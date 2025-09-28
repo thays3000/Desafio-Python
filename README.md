@@ -1,5 +1,5 @@
 # Desafio-Python
-Primeiro desfio Python
+Primeiro desafio Python
 # agenda.py
 
 contatos = []
